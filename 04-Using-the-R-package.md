@@ -25,11 +25,11 @@ The example files for this tutorial are provided in the example_data folder and 
 ##Species occurrence records
 Species occurrences can be provided to *sampbias* as an R `data.frame`, which can be loaded from any table format .txt file. The minimum input file needed to run *sampbias* is a table with species occurrences including three columns named "species", "decimallongitude", "decimallatitude". *Sampbias* can also directly work with data downloaded from the Global Biodiversity Information Facility data portal (GBIF). We will use the records of mammals from Borneo provided in the sampbias folder (GBIF, 2016) as example file throughout the tutorial. The file is also included as example data set in the package.
 
-Text files can easily be loaded into R as data.frame using the `read.table()` function. 
+Text files can easily be loaded into R as data.frame using the `read.csv()` function. 
 
 ```{r}
 #loading a text file to R
-occ <- read.table("mammals_borneo.csv", sep = "\t")
+occ <- read.csv("mammals_borneo.csv", sep = "\t")
 head(occ)
 ```
 **Note**: *Sampbias* evaluates the bias by comparing to a random sampling, meaning that the tool is not designed for single species data sets, as distribution of the records might then reflect ecological preferences, but rather for multi-species data sets. In general, the more species and the more records, the more reliable the results will be.
