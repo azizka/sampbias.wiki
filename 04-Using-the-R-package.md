@@ -40,32 +40,33 @@ See [here](https://cran.r-project.org/web/packages/sp/vignettes/intro_sp.pdf) an
 A sampbias analyses is run in one line of code via the `SamplingBias` function:
 
 ```{r}
-SamplingBias(x = occ, gaz = gazetteers)
+bias.out <- SamplingBias(x = occ, gaz = gazetteers)
 ```
 
-In addition to the input from above, `SamplingBias` offers a set of options to customize analyses which are critical for the results.
+In addition to the input from above, `SamplingBias` offers a set of options to customize analyses, of which the most important ones are shown in Tbale 1. See `?SamplingBias` for a detailed description of all options.
 
 
 |Option | Description|
 |---|---|
 |res|the raster resolution for the distance calculation to the geographic features and the data visualization in decimal degrees. The default is to one degree, but higher resolution will be desirable for most analyses. Res together with the extent of the input data determine computation time and memory requirements.|
-|buffer|The size of the geographic buffer around the extent of \code{ras} for the distance calculations in degrees, to account for geographic structures neighbouring the study area (such as a road right outside the study area). Should be a multiple of res.  Default is to res. For computational convenience, the gazetteers are cropped to the extent of the point occurrence data sets. To account for the fact, that, relevant structures might lay directly outside this extent, but still influencing the distribution of samples in the study area, the buffer option, gives the area, around the extent that should be included in the distance calculation.|
 |convexhull|logical. If TRUE, the empirical distribution (and the output maps) is restricted to cells within a convex hull polygon around \code{x}. If FALSE a rectangle around \code{x} is used.  Default = FALSE.|
 |terrestrial|logical. If TRUE, the empirical distribution (and the output maps) are restricted to terrestrial areas.  Default = TRUE.|
-|binsize|numeric.  The bin size (in meters!) for approximating the empirical and observed sample distributions. Should be slightly larger than res (which is in degrees). Default = res * 100000 * 1.1.|
 |biasdist|numerical.  A vector indicating the distance at which the average bias should be calculated for the output table (in meters). Can also be a single number. Default = c(0, 10000).|
-|ncores|The number of cores used for parallel computing. Must be lower than the available number of cores. Not finally implemented in version 0.1.0.|
-|plotextra|logical. If TRUE, creates a .pdf file with plots of the statistical distance distributions and bias effects.|
-|plotextrafile|The full path where the extra plot should be saved.|
-|verbose|If true the function reports progress, which is recommendable for large datasets.|
-
-
 
 #Output
+The output of SamplingBias is a list of different R objects. The package includes summary and plot methods for an easy exploration of the results.
 
-##Format
+```r{}
+summary(bias.out)
+plot(bias.out)
+```
+The plot function creates a set of publication level plots using the `ggplot2` package, including the number of occurrence per gridcell, the number of species per gridcell, a visualization of the bias for all gazetteers provided and the average bias of all gazetteers. To write the plots to a file, use `pdf` and `dev.off`:
 
-##Understanding output
+```r{}
+pdf("Your_file_name.pdf")
+plot(bias.out)
+dev.off()
+```
 
-plotting and summary
+
 
