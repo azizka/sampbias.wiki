@@ -80,19 +80,12 @@ The package includes summary and plot methods for an easy exploration of the res
 
 ```r{}
 summary(bias.out)
-plot(bias.out, gaz = gazetteers)
+plot(bias.out)
 ```
-The plot function creates a set of publication level plots using the `ggplot2` package, including the number of occurrence per gridcell, the number of species per gridcell, a visualization of the bias for all gazetteers provided and the average bias of all gazetteers. To write the plots to a file, use `pdf` and `dev.off`:
+The plot function creates a set of publication level plots using the `ggplot2` package, including the number of occurrence per gridcell, the number of species per gridcell, a visualization of the bias for all gazetteers provided and the average bias of all gazetteers. The gazetteers can be included into the plots with the gaz option. To write the plots to a file, use `pdf` and `dev.off`:
 
 ```r{}
 pdf("Your_file_name.pdf")
 plot(bias.out, gaz = gazetteers)
 dev.off()
 ```
-#References
-Example Occurrences:
-
-Default gazetteers:
-
-
-
