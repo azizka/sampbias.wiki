@@ -1,6 +1,6 @@
 #What is sampbias?
 
-*Sampbias* is a statistical method to evaluate and visualize geographic sampling biases in species distribution datasets, implemented as an R package and graphical-user-interface shiny app.
+*Sampbias* is a statistical method to evaluate and visualize geographic sampling biases in species distribution datasets, implemented as an R package and graphical-user-interface shiny app (https://azizka.shinyapps.io/sampbias/).
 
 #Description
 
