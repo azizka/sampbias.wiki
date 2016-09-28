@@ -4,15 +4,11 @@ Anyone with experience of logging species in nature - birders, conservation biol
 
 While it is unrealistic to expect that spatial biases in biodiversity data will ever disappear, it is crucial that *researchers realise the intrinsic biases associated with the biodiversity data they are dealing with*. This is in turn the first step towards estimating to which extent these biases may affect their analyses, results and conclusions drawn from such data. 
 
-
-
 #General concept
 The idea of comparing species distribution to random sampling
-
-#The maths
 
 #Distance calculation
 
 #Creating distributions of distances
 
-#References
+#The maths
