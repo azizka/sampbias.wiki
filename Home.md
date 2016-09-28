@@ -16,7 +16,7 @@ The results of *sampbias* can be used to identify priority for further collectio
 
 #Examples
 
-Example datasets for the R package are provided in the example_data folder. Further explanations on how to use *sampbias* and the theoretical background can be found on the gitHub wiki page. A build version of the package can be downloaded form the repository, or directly from R using the code shown in the wiki and below. The graphical-user-interface-based shiny app can be accessed at (REFERENCE TO SHINY APP).
+Example datasets for the R package are provided in the example_data folder. Further explanations on how to use *sampbias* and the theoretical background can be found on the gitHub wiki page. A build version of the package can be downloaded form the repository, or directly from R using the code shown in the wiki and below. The graphical-user-interface-based shiny app can be accessed at https://azizka.shinyapps.io/sampbias/.
 
 #For the impatient
 
