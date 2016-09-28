@@ -1,15 +1,12 @@
-The shiny version of *sampbias* is an app that can be accessed at https://azizka.shinyapps.io/sampbias/, or be downloaded locally from  "/app" in the main folder. The app has an easy to use graphical user interface which and is designed to give a overview on the sampling bias in a dataset and includes the main function of the Rpackage. 
+The shiny version of *sampbias* is accessible at https://azizka.shinyapps.io/sampbias/, or be downloaded locally from   . The app has an easy to use graphical user interface which and is designed to give a overview on the sampling bias in a data set and includes the main functions of sampbias. 
 
-Figure 1 one shows the app interface with the most important elements. To run an analyses, just upload a .csv file with occurrence information via the "File Input" drag menu (A), and the gazetteers using the "Gazetteer Input" menu (B). The occurrence file must be tab separated and include the column headers "species", "decimallongitude" and "decimallatitude", as for instance files downloaded from www.gbif.org. Currently only the default gazetteers available at https://github.com/azizka/sampbias/tree/master/shiny are implemented, for custom gazetteers, please refer to the R package. 
+Figure 1 one shows the apps interface. To run an analyses, just upload a .csv file with occurrence information via the "Occurrence File" menu (A). The occurrence file must be a tab separated table including the column headers "species", "decimallongitude" and "decimallatitude", as for instance files downloaded from www.gbif.org. An example input file can be found here . Currently only the default gazetteers are implemented, for custom gazetteers refer to the R package. 
 
-Once the input dataset and the gazeteers are loaded, the plot panel 1 (C) will show a rasterized image of the number of occurrence records, and plot panel 2 (D) will show a rasterized map of the number of species.
+Once the input data set is loaded the plot panel 1 (B) will show a rasterized image of the number of occurrence records, giving an overview on sampling effort. Depending on the size of the dataset the plot might need a few moments to load.
 
+#FIGURE HERE
 
-
-
-
-
-The radio buttons (B) allow to chose between among different analyses: showing number of occurrences per grid cell, number of species per gridcell, bias effect of airports, bias effect of cities, bias effect of rivers, bias effect of roads, average bias effect. The numeric input field, sets the resolution for the analyses (in decimal degrees lat/long). The results are displayed in the plot window (D). 
+As soon as the data are loaded and the Occurrence number plot is shown, the radio buttons (C) can be used to chose different bias plots for plot panel 2. The "Species" option shows a grid with Species number per gridcell, the options "Cities", "Airports", "Rivers", "Roads" show the bias effect of these features, the "Combined" option shows the average bias effect for all four features in space. The bias effect is **XXXX**, see 02 Background and theory for more details on the sampbias method. 
 
 
 
