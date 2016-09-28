@@ -12,7 +12,7 @@ Species occurrence datasets derived from biological collections or human observa
 
 The results of *sampbias* can be used to identify priority for further collection or digitalisation efforts, provide bias surfaces for species distribution modelling, or assess the reliability of scientific results based on publicly available species distribution data.
 
-*sampbias* thus offers an efficient, largely automated means for biodiversity scientists and non-specialists alike to further explore species occurrence data. 
+*Sampbias* thus offers an efficient, largely automated means for biodiversity scientists and non-specialists alike to further explore species occurrence data. 
 
 #Examples
 
