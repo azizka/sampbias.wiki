@@ -2,14 +2,14 @@ The shiny version of *sampbias* is accessible at https://azizka.shinyapps.io/sam
 
 Figure 1 one shows the apps interface. To run an analyses, just upload a .csv file with occurrence information via the "Occurrence File" menu (A). The occurrence file must be a tab separated table including the column headers "species", "decimallongitude" and "decimallatitude", as for instance files downloaded from www.gbif.org. An example input file can be found here. Currently only the default gazetteers are implemented, for custom gazetteers refer to the R package. Once the input data set is loaded the plot panel 1 (B) will show a rasterized image of the number of occurrence records, giving an overview on sampling effort. Depending on the size of the dataset the plot might need a few moments to load.
 
-#FIGURE HERE
+![](https://github.com/azizka/sampbias/blob/master/img/gitTutorialShiny_1.png)
 
 As soon as the data are loaded and the Occurrence number plot is shown, the radio buttons (C) can be used to chose different bias plots for plot panel 2 (D). The "Species" option shows a grid with Species number per gridcell, the options "Cities", "Airports", "Rivers", "Roads" show the bias effect of these features, the "Combined" option shows the average bias effect for all four features in space. The bias effect is **XXXX**, see 02 Background and theory for more details on the sampbias method. 
 
-#Figure 2
+![](https://github.com/azizka/sampbias/blob/master/img/gitTutorialShiny_2.png)
 
 The resolution of the analyses and plots can be change via the "Raster Resolution" field (E), while the resolution is changed an spurious error message might occur. Note that high resolution, in particular with large extents might lead to long computation times. For large analyses please refer to the R package.
 
-#Figure 3
+https://github.com/azizka/sampbias/blob/master/img/gitTutorialShiny_3.png
 
 **Note:** The method is the same in the app as in the R package, but due to computational constraints the available options, the dataset size and the resolution in the app are limited. For large scale data sets and high resolution analyses the R-package is therefore preferable. Data upload is limited to 50MB
