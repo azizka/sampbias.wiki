@@ -10,6 +10,6 @@ As soon as the data are loaded and the Occurrence number plot is shown, the radi
 
 The resolution of the analyses and plots can be change via the "Raster Resolution" field (E), while the resolution is changed an spurious error message might occur. Note that high resolution, in particular with large extents might lead to long computation times. For large analyses please refer to the R package.
 
-https://github.com/azizka/sampbias/blob/master/img/gitTutorialShiny_3.png
+![]https://github.com/azizka/sampbias/blob/master/img/gitTutorialShiny_3.png
 
 **Note:** The method is the same in the app as in the R package, but due to computational constraints the available options, the dataset size and the resolution in the app are limited. For large scale data sets and high resolution analyses the R-package is therefore preferable. Data upload is limited to 50MB
