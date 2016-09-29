@@ -57,7 +57,7 @@ A sampbias analyses is run in one line of code via the `SamplingBias` function:
 bias.out <- SamplingBias(x = occ, gaz = gazetteers)
 ```
 
-In addition to the input from above, `SamplingBias` offers a set of options to customize analyses, of which the most important ones are shown in Tbale 1. See `?SamplingBias` for a detailed description of all options.
+In addition to the input from above, `SamplingBias` offers a set of options to customize analyses, of which the most important ones are shown in Table 1. See `?SamplingBias` for a detailed description of all options.
 
 
 |Option | Description|
@@ -78,13 +78,15 @@ The output of `SamplingBias` is a list of different R objects.
 |biasmaps|a list of rasters, with the same length as gaz. Each element is the spatial projection of the bias effect for a sources of bias in gaz. The last raster in the list is the average over all bias sources.|
 |biastable|a data.frame, with the estimated bias effect for each bias source in gaz, at the distances specified by biasdist.|
 
+The bias effect is the fraction of samples expected to be missed at a given distance relative to distance 0. A high bias effect means a high fraction of missed records. The fractions are comparable between sources of bias and different data sets and the bias at any given distance can thus inform on the relative severity of a biasing source.
+
 The package includes summary and plot methods for an easy exploration of the results:
 
 ```r{}
 summary(bias.out)
 plot(bias.out)
 ```
-The plot function creates a set of publication level plots using the `ggplot2` package, including the number of occurrence per gridcell, the number of species per gridcell, a visualization of the bias for all gazetteers provided and the average bias of all gazetteers. The gazetteers can be included into the plots with the gaz option. To write the plots to a file, use `pdf` and `dev.off`:
+The plot function creates a set of publication level plots using the `ggplot2` package, including the number of occurrence per gridcell, the number of species per gridcell, a visualization of the bias for sources provided via the gazetteers in `gaz` and the average bias over all sources. To write the plots to a file, use `pdf` and `dev.off`:
 
 ```r{}
 pdf("Your_file_name.pdf")
