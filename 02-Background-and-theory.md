@@ -11,7 +11,7 @@ The idea of comparing species distribution to random sampling
 
 # Quantifying sampling bias using maximum likelihood
 
-Under the assumption that organisms exist across the entire area of interest, we can expect the number of sampled occurrences to be distributed uniformly in space (even though, of course, the density of individuals and the species composition may be heterogeneous).  With Sampbias we assess if a set of occurrences significantly departs from a null uniform distribution and whether these discrepancies between expected an observed distributions can be explained by distance from factors that may bias the probability of sampling (e.g. cities or roads). 
+Under the assumption that organisms exist across the entire area of interest, we can expect the number of sampled occurrences to be distributed uniformly in space (even though, of course, the density of individuals and the species composition may be heterogeneous).  With Sampbias we assess if a set of occurrences significantly departs from a null uniform distribution and whether these discrepancies between expected and observed distributions can be explained by distance from factors that potentially bias their sampling probability (e.g. distance from cities or roads). 
 
 Given the placement of a particular bias sources in the area of interest and assuming a uniform distribution of samples, the probability of a sampled occurrence located at a distance `d` from the closest bias source is a function of the amount of available area at that distance.
 That is, the larger the area located at distance `d` from a bias source the more samples we expect.
