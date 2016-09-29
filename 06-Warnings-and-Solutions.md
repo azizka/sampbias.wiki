@@ -2,7 +2,7 @@ Sampbias, might return warning messages depending on input data and settings. Al
 
 1.*"'gaz' not found, using standard gazetteers"*
 
-1.Occurs if the `gaz` option is not specified when calling `SamplingBias`, indicating a fall back to the default gazetteers distributed with the package. This is generally not a problem, and might even be desired. Note however, that the default gazetteers o are of global scale and thus, relatively coarse. So, especially for small scale analyses, more detailed regional to local gazetteers might be desirable. Default gazetteers include airports, cities, rivers and roads. Check [here](https://github.com/azizka/sampbias/wiki/04-Using-the-R-package#geographic-gazetteers) for more information on how to use custom gazetteers.
+>Occurs if the `gaz` option is not specified when calling `SamplingBias`, indicating a fall back to the default gazetteers distributed with the package. This is generally not a problem, and might even be desired. Note however, that the default gazetteers o are of global scale and thus, relatively coarse. So, especially for small scale analyses, more detailed regional to local gazetteers might be desirable. Default gazetteers include airports, cities, rivers and roads. Check [here](https://github.com/azizka/sampbias/wiki/04-Using-the-R-package#geographic-gazetteers) for more information on how to use custom gazetteers.
 
 *"Low resolution, increase resolution or switch to absolute distance calculation"*
 
