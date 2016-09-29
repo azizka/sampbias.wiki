@@ -13,8 +13,8 @@ The idea of comparing species distribution to random sampling
 
 Under the assumption that organisms exist across the entire area of interest, we can expect the number of sampled occurrences to be distributed uniformly in space (even though, of course, the density of individuals and the species composition may be heterogeneous).  With Sampbias we assess if a set of occurrences significantly departs from a null uniform distribution and whether these discrepancies between expected and observed distributions can be explained by distance from factors that potentially bias their sampling probability (e.g. distance from cities or roads). 
 
-Given the placement of a particular bias sources in the area of interest and assuming a uniform distribution of samples, the probability of a sampled occurrence located at a distance `d` from the closest bias source is a function of the amount of available area at that distance.
-That is, the larger the area located at distance `d` from a bias source the more samples we expect.
+Given the placement of a particular bias sources in the area of interest and assuming a uniform distribution of samples, the probability of a sampled occurrence located at a distance `x` from the closest bias source is a function of the amount of available area at that distance.
+That is, the larger the area located at distance `x` from a bias source the more samples we expect.
 For simplicity we discretize the area of interest in a number of grid cells and indicate with `f(x)` the function describing the number of available grid cells at any distance `x`, for `0 < x < max(x)`, where `max(x)` is the maximum observed distance from a bias source. The function `f(x)` is therefore calculated based on the distances of each grid cell from its closest bias source. 
 
 
