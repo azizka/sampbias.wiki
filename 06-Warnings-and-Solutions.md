@@ -4,7 +4,7 @@ Sampbias, might return warning messages depending on input data and settings. Al
 
 Occurs if the `gaz` option is not specified when calling `SamplingBias`, indicating a fall back to the default gazetteers distributed with the package. This is generally not a problem, and might even be desired. Note however, that the default gazetteers o are of global scale and thus, relatively coarse. So, especially for small scale analyses, more detailed regional to local gazetteers might be desirable. Default gazetteers include airports, cities, rivers and roads. Check [here](https://github.com/azizka/sampbias/wiki/04-Using-the-R-package#geographic-gazetteers) for more information on how to use custom gazetteers.
 
-"Low resolution, increase resolution or switch to absolute distance calculation"
+*"Low resolution, increase resolution or switch to absolute distance calculation"*
 
 Occurs if the number of bins for approximating the statistical distribution is lower than 100. The number of bins is dependent on res, so try to increase res. If an increase of res is not possible (e.g. due to computation time) try to adapt the number of bins directly via `binsize`. However, this might cause other problems and should be avoided. The minimum number of bins necessary for robust results is data set dependent and the threshold of 100 is currently arbitrary. Thus the warning does not necessarily indicated problems with the analysis. A best practice to evaluate if the low resolution is problematic is to switch on the `extraplot` option of `SamplingBias` and visually inspect the statistical distributions which should be as smooth as possible.
 
