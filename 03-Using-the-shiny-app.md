@@ -4,7 +4,7 @@ Figure 1 one shows the apps interface. To run an analyses, just upload a .csv fi
 
 ![](https://github.com/azizka/sampbias/blob/master/img/gitTutorialShiny_1.png)
 
-As soon as the data are loaded and the Occurrence number plot is shown, the radio buttons (C) can be used to chose different bias plots for plot panel 2 (D). The "Species" option shows a grid with Species number per gridcell, the options "Cities", "Airports", "Rivers", "Roads" show the bias effect of these features, the "Combined" option shows the average bias effect for all four features in space. The bias effect is **XXXX**, see 02 Background and theory for more details on the sampbias method. 
+As soon as the data are loaded and the Occurrence number plot is shown, the radio buttons (C) can be used to chose different bias plots for plot panel 2 (D). The "Species" option shows a grid with Species number per gridcell, the options "Cities", "Airports", "Rivers", "Roads" show the bias effect of these features, the "Combined" option shows the average bias effect for all four features in space. See 02 Background and theory for more details on the sampbias method. 
 
 ![](https://github.com/azizka/sampbias/blob/master/img/gitTutorialShiny_2.png)
 
