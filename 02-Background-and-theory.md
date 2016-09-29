@@ -7,7 +7,7 @@ While it is unrealistic to expect that spatial biases in biodiversity data will 
 #General concept
 The idea of comparing species distribution to random sampling
 
-#Distance calculation and statistical distriubtions
+#Distance calculation and statistical distributions
 
 # Quantifying sampling bias using maximum likelihood
 
