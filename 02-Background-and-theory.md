@@ -4,10 +4,14 @@ Anyone with experience of logging species in nature - birders, conservation biol
 
 While it is unrealistic to expect that spatial biases in biodiversity data will ever disappear, it is crucial that *researchers realise the intrinsic biases associated with the biodiversity data they are dealing with*. This is in turn the first step towards estimating to which extent these biases may affect their analyses, results and conclusions drawn from such data. 
 
-#General concept
-The idea of comparing species distribution to random sampling
 
-#Distance calculation and statistical distributions
+#General concept and distance calulations
+Sampbias is a statistical method and implementation to 1) visualize the distribution of occurrence records and species in any user-provided data set, 2) quantify the biasing effect of geographic features related to human accessibility, such as proximity to cities, rivers or roads, and 3) create publication-level graphs of these biasing effects in space.
+
+Sampbias evaluates the biasing effect of geographic features by comparing the statistical distance distribution observed in a user-provided data set to a simulated distribution expected under random sampling. Based on an arbitrary number of gazetteers indicating the position of the geographic features of interest, for instance roads, the expected statistical distribution of distances (“as the crow flies”) in the study area is calculated. Random sampling assumes no impact of environment or ecology on the distribution of occurrence records; therefore, sampbias can only be applied to multi-species data sets. 
+
+The method is scale independent, and any multi-species occurrence records can be tested against any set of geographic gazetteers. In general, reliability increases with increasing data set size. Default large-scale gazetteers for airports, cities, rivers and roads are provided with the package. Species Occurrence data as downloaded from the data portal of GBIF can be directly used as input data for sampbias. The output of the package includes measures of bias effect, comparison between different gazetteers (e.g. comparing biasing effect of roads and rivers), different taxa (e.g. birds vs. flowering plants) and different data sets (e.g. specimens vs human observations).
+
 
 # Quantifying sampling bias using maximum likelihood
 
