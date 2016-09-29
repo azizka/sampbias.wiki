@@ -72,11 +72,13 @@ The output of `SamplingBias` is a list of different R objects.
 
 |Object|Description|
 |---|---|
+|summa|A list of summary statistics for the sampbias analyses, including the total number of occurrence points in x, the total number of species in x, the extent of the output rasters as well as the settings for res, binsize, and convexhull used in the analyses.|
+|occurrences|a raster indicating occurrence records per grid cell, with resolution res.|
+|species|a raster with indicating the number of species per grid cell, with resolution res.|
+|biasmaps|a list of rasters, with the same length as gaz. Each element is the spatial projection of the bias effect for a sources of bias in gaz. The last raster in the list is the average over all bias sources.|
+|biastable|a data.frame, with the estimated bias effect for each bias source in gaz, at the distances specified by biasdist.|
 
-
-
-
-The package includes summary and plot methods for an easy exploration of the results.
+The package includes summary and plot methods for an easy exploration of the results:
 
 ```r{}
 summary(bias.out)
