@@ -86,6 +86,8 @@ The package includes summary and plot methods for an easy exploration of the res
 summary(bias.out)
 plot(bias.out)
 ```
+![](visualization_rpackage_application_githubtutorial.jpg)
+
 The plot function creates a set of publication level plots using the `ggplot2` package, including the number of occurrence per gridcell, the number of species per gridcell, a visualization of the bias for sources provided via the gazetteers in `gaz` and the average bias over all sources. To write the plots to a file, use `pdf` and `dev.off`:
 
 ```r{}
