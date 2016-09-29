@@ -1,8 +1,8 @@
 Sampbias, might return warning messages depending on input data and settings. All should be fixable, please rport new bugs [here] (https://github.com/azizka/sampbias/issues).
 
-*"'gaz' not found, using standard gazetteers"*
+1.*"'gaz' not found, using standard gazetteers"*
 
-Occurs if the `gaz` option is not specified when calling `SamplingBias`, indicating a fall back to the default gazetteers distributed with the package. This is generally not a problem, and might even be desired. Note however, that the default gazetteers o are of global scale and thus, relatively coarse. So, especially for small scale analyses, more detailed regional to local gazetteers might be desirable. Default gazetteers include airports, cities, rivers and roads. Check [here](https://github.com/azizka/sampbias/wiki/04-Using-the-R-package#geographic-gazetteers) for more information on how to use custom gazetteers.
+1.Occurs if the `gaz` option is not specified when calling `SamplingBias`, indicating a fall back to the default gazetteers distributed with the package. This is generally not a problem, and might even be desired. Note however, that the default gazetteers o are of global scale and thus, relatively coarse. So, especially for small scale analyses, more detailed regional to local gazetteers might be desirable. Default gazetteers include airports, cities, rivers and roads. Check [here](https://github.com/azizka/sampbias/wiki/04-Using-the-R-package#geographic-gazetteers) for more information on how to use custom gazetteers.
 
 *"Low resolution, increase resolution or switch to absolute distance calculation"*
 
@@ -28,6 +28,6 @@ Occurs if for any gazetteer no element is found with the study area, e.g. no roa
 
 Occurs if no elements for any gazetteer can be found in the study area. Increase the buffer or provide a more suitable set of gazetteers. Only occurrence and species raster are produced as output.
 
-"Gazetteers have NA values in first column, the corresponding entries will be ignored"
+*"Gazetteers have NA values in first column, the corresponding entries will be ignored"*
 
 Occurs if there are any NA entries in the `data` slot of the `SpatialPointsDataFrame` or `SpatialLinesDataFrame` objects used as gazetteers. Check the gazetteers and replace NA values with any value.
