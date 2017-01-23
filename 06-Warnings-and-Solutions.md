@@ -1,4 +1,4 @@
-Sampbias, might return warning messages depending on input data and settings. All should be fixable, please rport new bugs [here] (https://github.com/azizka/sampbias/issues).
+Sampbias, might return warning messages depending on input data and settings. All should be fixable, please report additional bugs [here] (https://github.com/azizka/sampbias/issues).
 
 1.*"'gaz' not found, using standard gazetteers"*
 
