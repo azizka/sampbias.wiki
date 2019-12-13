@@ -35,7 +35,7 @@ example.out <- SamplingBias(x = example.in, res = 0.1)
 
 summary(example.out)
 plot(example.out)
-```
+
 #projecting bias effect through space
 proj <- project_bias(example.out)
 map_bias(proj)
